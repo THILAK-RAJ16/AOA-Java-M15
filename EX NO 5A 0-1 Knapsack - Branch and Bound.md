@@ -1,6 +1,6 @@
 
 # EX 5A 0/1 Knapsack Problem - Branch&Bound 
-## DATE: 08-11-2025
+## DATE: 08-09-2026
 ## AIM:
 To Write a Java program to solve 0/1 Knapsack problem using Branch and Bound Approach.
 You are heading a college entrepreneurship cell that can invest in up to N student‑startups.
@@ -111,6 +111,6 @@ public class StartupShowcaseOptimizer {
 The program successfully solved 0/1 Knapsack problem using branch & bound and output is verified. 
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
