@@ -1,6 +1,6 @@
 
 # EX 5D Flower Planting.
-## DATE: 15-11-2025
+## DATE: 11-09-2026
 ## AIM:
 To write a Java program to for given constraints.
 You are given n gardens, labelled from 1 to n.
@@ -106,6 +106,6 @@ public class GardenFlowerPlanner {
 The program successfully implemented and the expected output is verified.
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
